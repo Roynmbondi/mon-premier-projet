@@ -4,3 +4,8 @@ auteur : Votre NOm | Date : 2025
 
 ## À propos
 Projet d'initiation à Git.
+
+## Sommaire
+- Introduction
+- Installation
+- Utilisation
